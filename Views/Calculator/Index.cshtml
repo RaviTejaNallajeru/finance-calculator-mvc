@@ -1,0 +1,75 @@
+﻿@{
+    var si = Model as SimpleInterestModel;
+    var ci = Model as CompoundInterestModel;
+    var emi = Model as EmiModel;
+}
+
+<ul class="nav nav-tabs mb-3" id="calcTabs">
+    <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#si">Simple</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#ci">Compound</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#emi">EMI</button>
+    </li>
+</ul>
+
+<div class="tab-content">
+
+    <!-- SIMPLE INTEREST -->
+    <div class="tab-pane fade show active" id="si">
+        <form asp-action="Calculate" method="post">
+            <input name="Principal" class="form-control mb-2" placeholder="Principal" />
+            <input name="Rate" class="form-control mb-2" placeholder="Rate (%)" />
+            <input name="Time" class="form-control mb-2" placeholder="Time (years)" />
+            <button class="btn btn-primary w-100">Calculate</button>
+        </form>
+
+        @if (ViewBag.Type == "SI" && si != null)
+        {
+            <div class="alert alert-success mt-3">
+                Result: @si.Result
+            </div>
+        }
+    </div>
+
+    <!-- COMPOUND -->
+    <div class="tab-pane fade" id="ci">
+        <form asp-action="CalculateCompound" method="post">
+            <input name="Principal" class="form-control mb-2" placeholder="Principal" />
+            <input name="Rate" class="form-control mb-2" placeholder="Rate (%)" />
+            <input name="Time" class="form-control mb-2" placeholder="Time (years)" />
+            <input name="Frequency" class="form-control mb-2" placeholder="Compounds/year" />
+            <button class="btn btn-success w-100">Calculate</button>
+        </form>
+
+        @if (ViewBag.Type == "CI" && ci != null)
+        {
+            <div class="alert alert-success mt-3">
+                Result: @ci.Result
+            </div>
+        }
+    </div>
+
+    <!-- EMI -->
+    <div class="tab-pane fade" id="emi">
+        <form asp-action="CalculateEmi" method="post">
+            <input name="Principal" class="form-control mb-2" placeholder="Loan Amount" />
+            <input name="Rate" class="form-control mb-2" placeholder="Rate (%)" />
+            <input name="Time" class="form-control mb-2" placeholder="Months" />
+            <button class="btn btn-warning w-100">Calculate</button>
+        </form>
+
+        @if (ViewBag.Type == "EMI" && emi != null)
+        {
+            <div class="alert alert-info mt-3">
+                EMI: @emi.EMI <br />
+                Total: @emi.TotalPayment <br />
+                Interest: @emi.TotalInterest
+            </div>
+        }
+    </div>
+
+</div>

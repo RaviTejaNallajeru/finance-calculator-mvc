@@ -1,0 +1,33 @@
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\appsettings.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.staticwebassets.runtime.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.staticwebassets.endpoints.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.exe
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.deps.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.runtimeconfig.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.dll
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\bin\Debug\net7.0\simple calculator.pdb
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.AssemblyInfoInputs.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.AssemblyInfo.cs
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.csproj.CoreCompileInputs.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.RazorAssemblyInfo.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.RazorAssemblyInfo.cs
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\scopedcss\bundle\simple calculator.styles.css
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\scopedcss\projectbundle\simple calculator.bundle.scp.css
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.dll
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\refint\simple calculator.dll
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.pdb
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\simple calculator.genruntimeconfig.cache
+C:\Users\krishna murthy\source\repos\simple calculator\simple calculator\obj\Debug\net7.0\ref\simple calculator.dll
